@@ -1,0 +1,12 @@
+# Matlab 自动保存和临时文件
+*.asv
+*.autosave
+slprj/
+
+# 较大的数据文件 (GitHub 限制单个文件 100MB，建议大图或大模型不要传)
+*.mat
+*.fig
+
+# 操作系统生成的垃圾文件
+.DS_Store
+Thumbs.db
